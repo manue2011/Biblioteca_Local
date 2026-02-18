@@ -1,0 +1,7 @@
+Mecanismo de creación del primer administrador:
+
+
+Este script utiliza la librería 'bcrypt' para encriptar la contraseña y el módulo de conexión a la base de datos para insertar directamente un usuario con el rol 'administrador'. 
+
+Para ejecutarlo y crear el primer acceso, se debe correr el siguiente comando en la terminal desde la raíz del proyecto:
+node scripts/setupAdmin.js

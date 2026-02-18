@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Gestión de Biblioteca</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+
+<body>
+    <h1>Biblioteca Local</h1>
+
+    <div id="login-section">
+        <h2>Iniciar Sesión</h2>
+        <form id="login-form">
+            <input type="text" id="username" placeholder="Usuario" required>
+            <input type="password" id="password" placeholder="Contraseña" required>
+            <button type="submit">Entrar</button>
+        </form>
+        <p id="login-error" style="color: red;"></p>
+    </div>
+
+    <div id="main-section" style="display: none;">
+        <h2 id="greeting"></h2>
+        <button id="logout-btn">Cerrar Sesión</button>
+
+        <div id="admin-panel" style="display: none;">
+            <h3>Panel de Administrador</h3>
+
+            <div style="border: 1px solid #ccc; padding: 10px; margin-bottom: 10px;">
+                <h4>Registrar Nuevo Usuario</h4>
+                <form id="register-form">
+                    <input type="text" id="reg-username" placeholder="Nuevo Usuario" required>
+                    <input type="password" id="reg-password" placeholder="Contraseña" required>
+                    <select id="reg-rol">
+                        <option value="normal">Normal</option>
+                        <option value="administrador">Administrador</option>
+                    </select>
+                    <button type="submit">Registrar</button>
+                </form>
+                <p id="reg-message"></p>
+            </div>
+
+            <div style="border: 1px solid #ccc; padding: 10px;">
+                <h4>Buscar Libros en Base de Datos</h4>
+                <input type="text" id="admin-search-input" placeholder="Buscar título o autor...">
+                <button id="admin-search-btn">Buscar</button>
+
+                <ul id="admin-books-list"></ul>
+
+                <div id="admin-pagination">
+                    <button id="admin-prev-btn" disabled>Anterior</button>
+                    <span id="admin-page-info">Página 1</span>
+                    <button id="admin-next-btn" disabled>Siguiente</button>
+                </div>
+            </div>
+
+            <div style="border: 1px solid #ccc; padding: 10px; margin-top: 10px;">
+            <h4>Añadir Nuevo Libro</h4>
+            <form id="add-book-form">
+                <input type="text" id="book-title" placeholder="Título del libro" required>
+                <input type="text" id="book-author" placeholder="Autor del libro" required>
+                <button type="submit">Guardar Libro</button>
+            </form>
+            <p id="add-book-message"></p>
+        </div>
+        </div>
+        
+
+
+    </div>
+
+
+    <div id="user-panel" style="display: none;">
+        <h3>Panel de Usuario Normal</h3>
+
+        <div style="border: 1px solid #ccc; padding: 10px;">
+            <h4>Buscar Libros en OpenLibrary</h4>
+            <input type="text" id="user-search-input" placeholder="Escribe un título o autor...">
+            <button id="user-search-btn">Buscar</button>
+
+            <ul id="user-books-list"></ul>
+
+            <div id="user-pagination">
+                <button id="user-prev-btn" disabled>Anterior</button>
+                <span id="user-page-info">Página 1</span>
+                <button id="user-next-btn" disabled>Siguiente</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="/js/app.js"></script>
+</body>
+
+</html>
